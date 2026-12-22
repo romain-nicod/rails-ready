@@ -126,7 +126,7 @@ bundle exec bundler-audit check --update
 | [`template.rb`](template.rb) | The generator itself, commented |
 | [`Gemfile`](Gemfile) | Three tiers — active, optional, deliberately not picked |
 
-## Origin and licensing
+## Licence, and origin
 
 This template is a **derivative work** of `minimal.rb` from
 [lewagon/rails-templates](https://github.com/lewagon/rails-templates), which is
@@ -138,8 +138,13 @@ What this repository adds is documented under *Structural decisions*: the
 dozen things a project installs by hand in week two, and four fixes for defects
 that cost time on every project.
 
-This repository's own contribution is released under **[CC BY 4.0](LICENSE)**:
-reuse it, adapt it, sell what you build with it, and keep the credit visible.
+This repository's own contribution is released under the
+**[GNU Affero General Public License, version 3](LICENSE)** (AGPL-3.0-only,
+version 3 only) for the code, and **[CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt)**
+for the documents. An application generated with `template.rb` receives no
+licence file from this repository: `NOTICE` grants an additional permission,
+so that the application picks its own terms. Le Wagon's text is in
+[`LICENSES/MIT.txt`](LICENSES/MIT.txt).
 
 Le Wagon's MIT terms attach to their material and continue to apply to it, so
 anyone reusing `template.rb` owes both. [`NOTICE`](NOTICE) states which is
