@@ -1,15 +1,64 @@
 rails-ready
 Copyright (c) 2026 Romain Nicod
 
-This work is licensed under the Creative Commons Attribution 4.0
-International License. The full text is in LICENSE, and a summary is at
-https://creativecommons.org/licenses/by/4.0/
+TWO LICENCES
+------------
+The code is licensed under the GNU Affero General Public License, version 3
+(AGPL-3.0-only). The full text is in LICENSE. The identifier is the SPDX one:
+version 3 only, not any later version. As sole author, the owner keeps the
+terms, and a later version of the licence is never applied without his
+decision.
 
-You are free to share and adapt this material, including commercially,
-provided you give credit. Credit is satisfied by keeping a line such as:
+The method, the documents, the templates and the agents are licensed under
+the Creative Commons Attribution-ShareAlike 4.0 International License
+(CC BY-SA 4.0). The legal code is in LICENSES/CC-BY-SA-4.0.txt, and a summary
+is at https://creativecommons.org/licenses/by-sa/4.0/
+
+Each tracked file is in exactly one class. The rule is the block below: a
+path is a shell-style pattern in which `*` also crosses a slash, and every
+tracked file matches exactly one line. There is no default class. No
+executable and no file of source code (.py, .rb, .sh, .js) is ever in the
+CC BY-SA class. A file under a third party's licence is labelled with that
+licence, and THIRD-PARTY MATERIAL below names it.
+
+```licence-classes
+CC-BY-SA-4.0 README.md
+CC-BY-SA-4.0 AGENTS.md
+CC-BY-SA-4.0 CLAUDE.md
+CC-BY-SA-4.0 NOTICE
+CC-BY-SA-4.0 docs/*.md
+MIT LICENSES/MIT.txt
+AGPL-3.0-only LICENSE
+AGPL-3.0-only LICENSES/CC-BY-SA-4.0.txt
+AGPL-3.0-only .gitignore
+AGPL-3.0-only Gemfile
+AGPL-3.0-only template.rb
+AGPL-3.0-only scripts/*
+```
+
+WHAT THE LICENCES PROTECT
+-------------------------
+Reciprocity: whoever shares a modified template shares it on the same terms,
+and under the AGPL that includes offering it to users over a network. The
+same holds for adapted documents and templates under CC BY-SA 4.0.
+
+WHAT THEY DO NOT PROTECT
+------------------------
+Reading by an AI. A licence does not stop a model from reading public text,
+and nothing here pretends otherwise.
+
+PUBLICATION
+-----------
+The work is shared by stages, through the stage gates: a part is published
+when its gate is passed, not before.
+
+CREDIT
+------
+Both licences ask for credit. It is satisfied by keeping a line such as:
 
   Based on rails-ready by Romain Nicod
-  (https://github.com/romain-nicod/rails-ready), licensed under CC BY 4.0.
+  (https://github.com/romain-nicod/rails-ready), licensed under AGPL-3.0-only (code)
+  and CC BY-SA 4.0 (method and documents).
 
 Keep it where a reader will see it: in the README of the work that reuses
 this one, or in the file itself. A credit buried in a commit message does
@@ -18,21 +67,49 @@ not satisfy the licence.
 If you modify this work, say so, so that nobody attributes your changes to
 the original.
 
-DERIVATIVE WORK, AND THE LICENCE THAT SURVIVES
-----------------------------------------------
+DERIVATIVE WORK, AND WHAT TEMPLATE.RB WRITES INTO YOUR APPLICATION
+------------------------------------------------------------------
 `template.rb` is a derivative work of `minimal.rb` from
 lewagon/rails-templates (https://github.com/lewagon/rails-templates),
-Copyright 2017 Le Wagon, used under the MIT License. Roughly seventy percent
-of its executable lines come from that file: the gem set, the Sprockets and
-Bootstrap wiring, the stylesheet layout and the Simple Form setup are
-Le Wagon's work.
+Copyright 2017 Le Wagon, used under the MIT License. The text is in
+LICENSES/MIT.txt. Roughly seventy percent of its executable lines come from
+that file: the gem set, the Sprockets and Bootstrap wiring, the stylesheet
+layout and the Simple Form setup are Le Wagon's work.
 
 The MIT terms attach to that material and continue to apply to it. The
-CC BY 4.0 licence above covers this repository's own contribution. Anyone
+AGPL-3.0-only licence above covers Romain Nicod's contribution. Anyone
 reusing `template.rb` therefore owes both: Le Wagon's MIT notice, and the
-attribution asked for here.
+terms of this NOTICE.
 
-At generation time `template.rb` downloads lewagon/rails-stylesheets
-(https://github.com/lewagon/rails-stylesheets). That repository declares no
-licence, so its terms are undetermined. It is not redistributed here: the
-download happens on the user's machine.
+Additional permission under section 7 of the GNU AGPL version 3, and the
+matching permission of the licensor for the files under CC BY-SA 4.0: Romain
+Nicod's contribution to every file that `template.rb` writes into an
+application may be used, modified and distributed under the terms that
+application chooses. Le Wagon's material in those files stays under the MIT
+License; its credit reaches the application through the THIRD-PARTY MATERIAL
+of the application's own NOTICE. `template.rb` writes no LICENSE, NOTICE or
+LICENSES/ file into the application, so the application starts without a
+licence file and picks its own.
+
+The permission covers the files `template.rb` writes, not rails-ready itself:
+use of the template stays under the two licences above. Whoever conveys a copy
+of rails-ready may remove this permission from that copy (AGPL section 7), and
+applications generated from such a copy lose it.
+
+THIRD-PARTY MATERIAL
+--------------------
+- lewagon/rails-templates, `minimal.rb`: MIT, Copyright 2017 Le Wagon
+  (LICENSES/MIT.txt), see above.
+
+- At generation time `template.rb` downloads lewagon/rails-stylesheets
+  (https://github.com/lewagon/rails-stylesheets). That repository declares no
+  licence, so its terms are undetermined. It is not redistributed here: the
+  download happens on the user's machine.
+
+EARLIER VERSIONS
+----------------
+Every version of this repository up to and including commit c561656fe659c88d0301265da34474c77048765d
+(2026-10-24) is licensed under CC BY 4.0 as released, and stays under it: an
+open licence is not withdrawn from a copy already received. The terms of this
+NOTICE start at the commit that relicenses the repository to AGPL-3.0-only and
+CC BY-SA 4.0 (decision of 08/11/2026), and apply from that commit on.
